@@ -11,7 +11,7 @@ The **zero-padding** of the PDF enhances the fit of components, which are close 
 
 ## Limitations
 
-The **precision** of the method is limited by the underlying Gamma PDF approximation, based on Lanczos (1964) algorithm which is computationally fast but may deviate from more accurate estimations given its relative error (below 2.0e-10). Nevertheless higher tolerances in the optimis****ation may yield slightly better results.
+The **precision** of the method is limited by the underlying Gamma PDF approximation, based on Lanczos (1964) algorithm which is computationally fast but may deviate from more accurate estimations given its relative error (below 2.0e-10). Nevertheless higher tolerances in the optimisation may yield slightly better results.
 
 ## References
 
