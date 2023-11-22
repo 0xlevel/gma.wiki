@@ -7,7 +7,7 @@ The main functions provide
 - a detailed documentation (MATLAB `help`)
 
 The separation in modules, layers by abstraction and composites should facilitate further development and customisation:
-![gma_dependency_graph](https://github.com/0xlevel/gma/assets/4135987/2298b9da-6007-4983-92ed-96549259f169)
+![gma_dependency_graph](https://github.com/0xlevel/gma/assets/4135987/db8a7f8a-b403-45fa-8beb-815afd24762d)
 
 ### Reproducibility and versatility
 
